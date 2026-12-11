@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm John.
 
-<!--
-**matsubara104-alt/matsubara104-alt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a digital marketing specialist and music producer based in Taiwan, with interests in search technologies, content strategy, data analytics, and creative production.
 
-Here are some ideas to get you started:
+## Professional Focus
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Search Engine Optimization (SEO)
+- Generative Engine Optimization (GEO)
+- Digital marketing and content strategy
+- GA4 and search analytics
+- Structured data and search visibility
+- AI-assisted workflows
+- Music production and composition
+
+## Current Interests
+
+- AI search visibility and measurement
+- Digital marketing workflow automation
+- Data-driven content strategy
+- Technical documentation
+- Creative applications of AI
+
+## Languages
+
+- Traditional Chinese (Taiwan)
